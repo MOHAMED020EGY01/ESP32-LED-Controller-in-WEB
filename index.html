@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>ESP32 Control Panel</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="card">
+            <h2>🎛️ ESP32 Control</h2>
+
+            <hr style="border-color: #334155; margin: 25px 0" />
+
+            <h3>16-RGB Control</h3>
+            <div style="display: flex; justify-content: center; gap: 10px">
+                <button class="btn-action" onclick="rgb(3)">ON</button>
+                <button
+                    class="btn-action"
+                    style="background: #64748b"
+                    onclick="stopRgb()">
+                    OFF
+                </button>
+            </div>
+            <hr />
+            <h3>16-Channel Control</h3>
+            <div style="display: flex; justify-content: center; gap: 10px">
+                <button class="btn-action" onclick="setAll(true)">All
+                    ON</button>
+                <button
+                    class="btn-action"
+                    style="background: #64748b"
+                    onclick="setAll(false)">
+                    All OFF
+                </button>
+            </div>
+
+            <div class="shift-grid" id="shiftGrid"></div>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>

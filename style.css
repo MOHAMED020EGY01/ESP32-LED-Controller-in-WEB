@@ -1,0 +1,107 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --primary: #3b82f6;
+    --on: #22c55e;
+    --off: #ef4444;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+
+h2,
+h3 {
+    margin-bottom: 20px;
+    color: #e2e8f0;
+}
+
+/* Buttons */
+button {
+    padding: 12px 24px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: transform 0.1s, opacity 0.2s;
+    color: white;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-on {
+    background: var(--on);
+}
+
+.btn-off {
+    background: var(--off);
+}
+
+.btn-action {
+    background: var(--primary);
+    width: 45%;
+}
+
+/* Status Text */
+.status {
+    margin: 20px 0;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#state {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+/* Grid for Shift Register */
+.shift-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.led-btn {
+    aspect-ratio: 1;
+    font-size: 18px;
+    border-radius: 8px;
+    background: #334155;
+    border: 2px solid transparent;
+}
+
+.led-btn.active {
+    background: var(--on);
+    box-shadow: 0 0 10px var(--on);
+    border-color: #86efac;
+}
+
+.led-btn.inactive {
+    background: #334155;
+    color: #94a3b8;
+}
